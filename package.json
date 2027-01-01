@@ -1,6 +1,6 @@
 {
   "name": "@certainbore/vue-router-app",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Stack-based navigation for Vue applications",
   "files": [
