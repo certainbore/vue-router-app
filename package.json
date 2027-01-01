@@ -1,0 +1,50 @@
+{
+  "name": "@certainbore/vue-router-app",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Stack-based navigation for Vue applications",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "vite build && vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:router5": "vitest run --config vitest.router5.config.ts",
+    "typecheck:router5": "vue-tsc -p tsconfig.router5.json --noEmit",
+    "check": "npm run typecheck && npm run typecheck:router5 && npm test && npm run test:router5 && npm run build"
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=5",
+    "vue": "^3.3.0",
+    "vue-router": "^4.0.0 || ^5.0.0"
+  },
+  "peerDependenciesMeta": {},
+  "devDependencies": {
+    "@capacitor/core": "^9.2.1",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "jsdom": "^31.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5",
+    "vue-router-v5": "npm:vue-router@^5.7.7",
+    "vue-tsc": "^3.4.5"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
