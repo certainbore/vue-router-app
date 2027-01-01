@@ -2,6 +2,10 @@
 
 Navegación por stacks para Vue 3 y Vue Router 4 y 5, con detección de Capacitor y PWA. El paquete se distribuye como ESM con declaraciones TypeScript y se puede consumir desde JavaScript.
 
+## Demo
+
+Explora la [demo interactiva en GitHub](https://github.com/certainbore/vue-router-app-demo) para ver ejemplos de navegación, caché y transiciones.
+
 ## Instalación y uso
 
 ```sh
